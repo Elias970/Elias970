@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm Elias 👋
 
-<!--
-**Elias970/Elias970** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+IT Security enthusiast with a passion for automation. I enjoy breaking things to understand how they work and building scripts to make life easier.
 
-Here are some ideas to get you started:
+## What I'm Into
+- **Security Research** - CTFs, penetration testing, vulnerability analysis
+- **Automation** - If it can be scripted, we should do it
+- **Tool Development** - Creating solutions that solve real problems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## TryHackMe Progress
+[![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/Flappy11.png)](https://tryhackme.com/p/Flappy11)
+
+## Connect
+Feel free to check out my repositories and don't hesitate to reach out for collaborations or security discussions.
+
+---
+*"Automate the boring stuff, hack the interesting stuff"*
